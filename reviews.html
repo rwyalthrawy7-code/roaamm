@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التقييم - Dog comfort hotel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Dog comfort hotel</h1>
+  <p>فندق متخصص في رعاية الكلاب والحيوانات الأليفة</p>
+  <div class="header-buttons">
+    <button id="darkBtn" onclick="darkMode()">🌙 الوضع الليلي</button>
+    <button id="transBtn" onclick="translatePage()">🌐 English</button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html"   data-key="navHome">الرئيسية</a>
+  <a href="food.html"    data-key="navFood">الطعام</a>
+  <a href="health.html"  data-key="navHealth">الصحة والجمال</a>
+  <a href="cats.html"    data-key="navCats">رعاية القطط</a>
+  <a href="offers.html"  data-key="navOffers">العروض</a>
+  <a href="about.html"   data-key="navAbout">من نحن</a>
+  <a href="reviews.html" data-key="navReviews">التقييم</a>
+  <a href="booking.html" data-key="navBooking">احجز الآن</a>
+  <a href="cart.html"    data-key="navCart">🛒 السلة <span id="cartBadge" style="background:#fff;color:#ff7a00;border-radius:50%;padding:1px 6px;font-size:0.75rem;font-weight:700;display:none;margin-right:3px"></span></a>
+  <div class="search-wrapper">
+    <input id="search" placeholder="ابحث..." autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</nav>
+
+<section>
+  <h2>التقييم</h2>
+  <p>يمكنك تقييم تجربتك في المركز من خلال اختيار عدد النجوم.</p>
+  <div class="stars">
+    <span onclick="rate(1)">⭐</span>
+    <span onclick="rate(2)">⭐</span>
+    <span onclick="rate(3)">⭐</span>
+    <span onclick="rate(4)">⭐</span>
+    <span onclick="rate(5)">⭐</span>
+  </div>
+  <p id="ratingMsg"></p>
+
+  <div style="margin-top:44px;">
+    <h3 style="color:var(--primary);font-size:1.3rem;font-weight:800;margin-bottom:20px;">آراء عملائنا</h3>
+    <div class="cards-container" style="max-width:800px;margin:0 auto;">
+      <div class="card" style="width:220px;padding:22px 20px;text-align:right;">
+        <div style="font-size:1.2rem;margin-bottom:8px;">⭐⭐⭐⭐⭐</div>
+        <p style="font-size:0.93rem;line-height:1.7;color:var(--text);font-weight:500;">"خدمة ممتازة! كلبي كان سعيداً جداً وعاد نظيفاً ومريحاً."</p>
+        <p style="margin-top:10px;font-weight:700;color:var(--primary);font-size:0.9rem;">— سارة أحمد</p>
+      </div>
+      <div class="card" style="width:220px;padding:22px 20px;text-align:right;">
+        <div style="font-size:1.2rem;margin-bottom:8px;">⭐⭐⭐⭐⭐</div>
+        <p style="font-size:0.93rem;line-height:1.7;color:var(--text);font-weight:500;">"أفضل مركز رعاية جربته، الفريق محترف ومهتم بكل التفاصيل."</p>
+        <p style="margin-top:10px;font-weight:700;color:var(--primary);font-size:0.9rem;">— محمد علي</p>
+      </div>
+      <div class="card" style="width:220px;padding:22px 20px;text-align:right;">
+        <div style="font-size:1.2rem;margin-bottom:8px;">⭐⭐⭐⭐</div>
+        <p style="font-size:0.93rem;line-height:1.7;color:var(--text);font-weight:500;">"قطتي تحب المكان وترجع دائماً بصحة ممتازة. شكراً!"</p>
+        <p style="margin-top:10px;font-weight:700;color:var(--primary);font-size:0.9rem;">— نور الدين</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Dog comfort hotel — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

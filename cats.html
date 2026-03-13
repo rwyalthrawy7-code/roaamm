@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رعاية القطط - Dog comfort hotel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Dog comfort hotel</h1>
+  <p>فندق متخصص في رعاية الكلاب والحيوانات الأليفة</p>
+  <div class="header-buttons">
+    <button id="darkBtn" onclick="darkMode()"> الوضع الليلي</button>
+    <button id="transBtn" onclick="translatePage()"> English</button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html"   data-key="navHome">الرئيسية</a>
+  <a href="food.html"    data-key="navFood">الطعام</a>
+  <a href="health.html"  data-key="navHealth">الصحة والجمال</a>
+  <a href="cats.html"    data-key="navCats">رعاية القطط</a>
+  <a href="offers.html"  data-key="navOffers">العروض</a>
+  <a href="about.html"   data-key="navAbout">من نحن</a>
+  <a href="reviews.html" data-key="navReviews">التقييم</a>
+  <a href="booking.html" data-key="navBooking">احجز الآن</a>
+  <a href="cart.html"    data-key="navCart"> السلة <span id="cartBadge" style="background:#fff;color:#ff7a00;border-radius:50%;padding:1px 6px;font-size:0.75rem;font-weight:700;display:none;margin-right:3px"></span></a>
+  <div class="search-wrapper">
+    <input id="search" placeholder="ابحث..." autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</nav>
+
+<section>
+  <h2>رعاية القطط</h2>
+  <p>نوفر خدمات شاملة لرعاية القطط مع الاهتمام بصحتها وسعادتها.</p>
+
+  <div class="cards-container">
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://media.istockphoto.com/id/1211577722/photo/cat-food.jpg?s=1024x1024&w=is&k=20&c=47_zLgCyFjIkKvrkTcnHBP7yC6a-qT5t6nI1Xrli8M0=" alt="تغذية القطط"></div>
+      <h3>تغذية القطط</h3>
+      <p>10$</p>
+      <button class="add" onclick="addToCart('تغذية القطط',10)">إضافة إلى السلة</button>
+    </div>
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://images.pexels.com/photos/7726077/pexels-photo-7726077.jpeg" alt="اللعب والنشاط"></div>
+      <h3>اللعب والنشاط</h3>
+      <p>5$</p>
+      <button class="add" onclick="addToCart('اللعب والنشاط',5)">إضافة إلى السلة</button>
+    </div>
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://media.istockphoto.com/id/184607712/photo/cat-grooming.jpg?s=1024x1024&w=is&k=20&c=d4RU1pdv3wr2ySk0lMxh1eRisdHYp6TgOBJZkQ5RKlo=" alt="العناية بالفرو"></div>
+      <h3>العناية بالفرو</h3>
+      <p>15$</p>
+      <button class="add" onclick="addToCart('العناية بالفرو',15)">إضافة إلى السلة</button>
+    </div>
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://images.pexels.com/photos/416160/pexels-photo-416160.jpeg" alt="أماكن نوم مريحة"></div>
+      <h3>أماكن نوم مريحة</h3>
+      <p>19$</p>
+      <button class="add" onclick="addToCart('أماكن نوم مريحة',19)">إضافة إلى السلة</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Dog comfort hotel — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

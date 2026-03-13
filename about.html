@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>من نحن - Dog comfort hotel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Dog comfort hotel</h1>
+  <p>فندق متخصص في رعاية الكلاب والحيوانات الأليفة</p>
+  <div class="header-buttons">
+    <button id="darkBtn" onclick="darkMode()"> الوضع الليلي</button>
+    <button id="transBtn" onclick="translatePage()"> English</button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html"   data-key="navHome">الرئيسية</a>
+  <a href="food.html"    data-key="navFood">الطعام</a>
+  <a href="health.html"  data-key="navHealth">الصحة والجمال</a>
+  <a href="cats.html"    data-key="navCats">رعاية القطط</a>
+  <a href="offers.html"  data-key="navOffers">العروض</a>
+  <a href="about.html"   data-key="navAbout">من نحن</a>
+  <a href="reviews.html" data-key="navReviews">التقييم</a>
+  <a href="booking.html" data-key="navBooking">احجز الآن</a>
+  <a href="cart.html"    data-key="navCart"> السلة <span id="cartBadge" style="background:#fff;color:#ff7a00;border-radius:50%;padding:1px 6px;font-size:0.75rem;font-weight:700;display:none;margin-right:3px"></span></a>
+  <div class="search-wrapper">
+    <input id="search" placeholder="ابحث..." autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</nav>
+
+<section>
+  <h2>من نحن</h2>
+  <p class="about-intro">
+    نحن في <b>Dog comfort hotel</b> مركز متخصص في رعاية الحيوانات الأليفة، ونسعى لتوفير أفضل بيئة آمنة ومريحة للكلاب والقطط.
+    نقدم خدمات متكاملة تشمل التغذية الصحية، العناية، والأنشطة الترفيهية لضمان سعادة وصحة الحيوانات الأليفة يومياً.
+  </p>
+
+  <div class="cards-container">
+    <div class="card">
+      <h3> رؤيتنا</h3>
+      <p>أن نصبح من أفضل مراكز رعاية الحيوانات الأليفة من خلال تقديم خدمات عالية الجودة واهتمام كامل بصحة وسعادة الحيوانات.</p>
+    </div>
+    <div class="card">
+      <h3> مهمتنا</h3>
+      <p>تقديم رعاية متكاملة تشمل التغذية الصحية، النظافة، الأنشطة الترفيهية، والمتابعة اليومية للحيوانات.</p>
+    </div>
+    <div class="card">
+      <h3> خدماتنا</h3>
+      <p>الرعاية اليومية، العناية والنظافة، واللعب والنشاط — كل ما يحتاجه حيوانك الأليف في مكان واحد.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Dog comfort hotel — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

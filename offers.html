@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>العروض - Dog comfort hotel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<style>
+.packages-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.package-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px 20px;
+  width: 230px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  position: relative;
+  text-align: center;
+}
+
+.package-card:hover {
+  transform: scale(1.05);
+}
+
+.package-card.classic { border-top: 4px solid #999; }
+.package-card.premium { border-top: 4px solid #ff7a00; }
+.package-card.luxury  { border-top: 4px solid #c9a227; }
+
+.pkg-badge {
+  display: inline-block;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.classic .pkg-badge { background: #999; }
+.premium .pkg-badge { background: #ff7a00; }
+.luxury  .pkg-badge { background: #c9a227; }
+
+.package-card h3 {
+  font-size: 1.1rem;
+  margin: 8px 0 15px;
+  color: #333;
+}
+
+.package-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  text-align: right;
+}
+
+.package-card ul li {
+  padding: 7px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.package-card ul li::before {
+  content: "- ";
+  color: #ff7a00;
+  font-weight: bold;
+}
+
+.pkg-btn {
+  background: #ff7a00;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.pkg-btn:hover { background: #e06a00; }
+.luxury .pkg-btn { background: #c9a227; }
+.luxury .pkg-btn:hover { background: #a8841e; }
+
+.popular-tag {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ff4500;
+  color: white;
+  font-size: 0.72rem;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Dog comfort hotel</h1>
+<p>فندق متخصص في رعاية الكلاب والحيوانات الأليفة</p>
+<div class="header-buttons">
+    <button onclick="darkMode()">🌙 الوضع الليلي</button>
+    <button onclick="translatePage()">🌐 الترجمة</button>
+</div>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="food.html">الطعام</a>
+<a href="health.html">الصحة والجمال</a>
+<a href="cats.html">رعاية القطط</a>
+<a href="offers.html">العروض</a>
+<a href="about.html">من نحن</a>
+<a href="reviews.html">التقييم</a>
+<a href="booking.html">احجز الآن</a>
+<a href="cart.html">السلة</a>
+<input id="search" placeholder="ابحث..." onkeyup="searchSite()">
+</nav>
+
+<section>
+<h2>الحزم</h2>
+
+<div class="packages-grid">
+
+  <div class="package-card classic">
+    <span class="pkg-badge">كلاسيكية</span>
+    <h3>الحزمة الكلاسيكية</h3>
+    <ul>
+      <li>جلسة استحمام</li>
+      <li>تنظيف الفرو</li>
+      <li>المشي مرتين يوميا</li>
+    </ul>
+    <button class="pkg-btn" onclick="alert('تم اختيار الحزمة الكلاسيكية!')">احجز الآن</button>
+  </div>
+
+  <div class="package-card premium">
+    <div class="popular-tag">الاكثر طلبا</div>
+    <span class="pkg-badge">مميزة</span>
+    <h3>الحزمة المميزة</h3>
+    <ul>
+      <li>جلسة استحمام</li>
+      <li>تنظيف اللعب</li>
+      <li>المشي ثلاث مرات يوميا</li>
+    </ul>
+    <button class="pkg-btn" onclick="alert('تم اختيار الحزمة المميزة!')">احجز الآن</button>
+  </div>
+
+  <div class="package-card luxury">
+    <span class="pkg-badge">فاخرة</span>
+    <h3>الحزمة الفاخرة</h3>
+    <ul>
+      <li>خدمة كاملة مع متابعة يومية</li>
+      <li>صور وتحديثات للمالكين</li>
+    </ul>
+    <button class="pkg-btn" onclick="alert('تم اختيار الحزمة الفاخرة!')">احجز الآن</button>
+  </div>
+
+</div>
+</section>
+
+<footer>
+<p>© Dog comfort hotel</p>
+</footer>
+
+</body>
+</html>

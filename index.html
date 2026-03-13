@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرئيسية - Dog comfort hotel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Dog comfort hotel</h1>
+  <p>فندق متخصص في رعاية الكلاب والحيوانات الأليفة</p>
+  <div class="header-buttons">
+    <button id="darkBtn" onclick="darkMode()">الوضع الليلي</button>
+    <button id="transBtn" onclick="translatePage()"> English</button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html"   data-key="navHome">الرئيسية</a>
+  <a href="food.html"    data-key="navFood">الطعام</a>
+  <a href="health.html"  data-key="navHealth">الصحة والجمال</a>
+  <a href="cats.html"    data-key="navCats">رعاية القطط</a>
+  <a href="offers.html"  data-key="navOffers">العروض</a>
+  <a href="about.html"   data-key="navAbout">من نحن</a>
+  <a href="reviews.html" data-key="navReviews">التقييم</a>
+  <a href="booking.html" data-key="navBooking">احجز الآن</a>
+  <a href="cart.html"    data-key="navCart"> السلة <span id="cartBadge" style="background:#fff;color:#ff7a00;border-radius:50%;padding:1px 6px;font-size:0.75rem;font-weight:700;display:none;margin-right:3px"></span></a>
+  <div class="search-wrapper">
+    <input id="search" placeholder="ابحث..." autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</nav>
+
+<section>
+  <h2>مرحبا بكم في Dog comfort hotel</h2>
+ <p style="max-width:800px;margin:auto;line-height:1.85;font-size:1.05rem;color:var(--text-muted);">
+    نحن نوفر بيئة آمنة ومريحة للحيوانات الأليفة مع فريق متخصص يهتم بكل تفاصيل راحتهم وصحتهم.
+    هدفنا تقديم أفضل رعاية ممكنة لضمان سعادة وصحة حيوانكم الأليف يومياً.
+  </p>
+ </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Dog comfort hotel — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
